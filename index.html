@@ -374,7 +374,7 @@ const artSVG = k => `<svg viewBox="0 0 200 160" aria-hidden="true" focusable="fa
 
   function renderMenu() {
     $('#tabs').innerHTML = CATEGORIES.map(c => `<button type="button" data-jump="${c.id}">${t(c)}</button>`).join('');
-    const refill = `<p class="refill">${lang === 'ar' ? `✱ إعادة تعبئة الكوب بـ ${REFILL} ر.س` : `✱ Cup refills for SAR ${REFILL}`}</p>`;
+    const refill = `<p class="refill">${lang === 'ar' ? `إعادة تعبئة الكوب بـ ${REFILL} ر.س` : `Cup refills for SAR ${REFILL}`}</p>`;
     $('#list').innerHTML = CATEGORIES.map(c => `${c.id === 'hot' ? refill : ''}
       <section class="group" id="g-${c.id}" aria-labelledby="h-${c.id}"><h3 id="h-${c.id}">${t(c)}</h3>
       <div class="rows">${MENU.filter(m => m.cat === c.id).map(row).join('')}</div></section>`).join('');
