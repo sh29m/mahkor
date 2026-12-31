@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شاهي محكور | Mahkoor Tea</title>
+<meta name="description" content="منيو شاهي محكور: شاهي أحمر وأخضر، قهوة، سحلب، ترمس شاي، مشروبات صيفية وسناكات.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#menu" data-ar="انتقل إلى المنيو" data-en="Skip to menu"></a>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a href="#home" class="brand"><img src="assets/logo-light.png" alt="شاهي محكور Mahkoor Tea" width="112" height="56"></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة"><span></span><span></span></button>
+    <nav id="nav" aria-label="التنقل الرئيسي">
+      <a href="#about" data-ar="عن محكور" data-en="About"></a>
+      <a href="#featured" data-ar="مختاراتنا" data-en="Highlights"></a>
+      <a href="#menu" data-ar="المنيو" data-en="Menu"></a>
+      <a href="#visit" data-ar="زورونا" data-en="Visit"></a>
+      <button class="lang" type="button" id="lang"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 data-ar="روّق على&#10;<em>شاهي محكور</em>" data-en="Slow down over&#10;<em>Mahkoor tea</em>"></h1>
+      <p data-ar="شاهي أحمر وأخضر، قهوة، سحلب في الشتاء، مشروبات باردة للصيف، وسناكات تكمّل القعدة." data-en="Red and green tea, coffee, sahlab in winter, cold drinks for summer, and snacks to go with them."></p>
+      <div class="actions">
+        <a class="btn solid" href="#menu" data-ar="تصفّح المنيو" data-en="Browse the menu"></a>
+        <a class="btn ghost" href="#visit" data-ar="زورونا" data-en="Visit us"></a>
+      </div>
+      <p class="refill-note" data-ar="إعادة تعبئة الكوب بـ <b>5 ر.س</b>" data-en="Cup refills for <b>SAR 5</b>"></p>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="halo"></div><div id="heroArt"></div></div>
+  </div>
+  <div class="ribbon" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 50C240 110 480 0 760 30s470 70 680 0v60H0Z"/></svg>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <h2 data-ar="القعدة تحلى بكاسة شاهي" data-en="A glass of tea makes the sitting"></h2>
+    <div>
+      <p class="lead" data-ar="في محكور الشاهي هو الأساس. اختر أحمر أو أخضر، في كاسة أو كوب سفري، وبالحجم اللي يناسبك." data-en="At Mahkoor, tea comes first. Pick red or green, in a glass or a to-go cup, in the size that suits you."></p>
+      <dl class="facts">
+        <div><dt data-ar="للجَمعة" data-en="For a group"></dt><dd data-ar="ترمس شاي" data-en="A flask of tea"></dd></div>
+        <div><dt data-ar="في الشتاء" data-en="In winter"></dt><dd data-ar="سحلب وحيسه" data-en="Sahlab and hais"></dd></div>
+        <div><dt data-ar="في الصيف" data-en="In summer"></dt><dd data-ar="آيس تي، ليمون بالنعناع، حبحب، كركديه" data-en="Iced tea, lemon mint, watermelon, hibiscus"></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section featured" id="featured">
+  <div class="wrap">
+    <h2 data-ar="مختارات محكور" data-en="Mahkoor highlights"></h2>
+    <div class="feature-grid" id="featureGrid"></div>
+  </div>
+</section>
+
+<section class="section menu" id="menu">
+  <div class="wrap">
+    <h2 data-ar="المنيو" data-en="The menu"></h2>
+    <p class="sub" data-ar="كل الأصناف والأسعار بالريال السعودي." data-en="Every item and price, in Saudi riyals."></p>
+    <div class="tabs" id="tabs"></div>
+    <div id="list"></div>
+  </div>
+</section>
+
+<section class="section visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 data-ar="حيّاكم" data-en="Come by"></h2>
+      <dl class="info" id="info"></dl>
+      <ul class="social" id="social"></ul>
+    </div>
+    <div class="map" id="map"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/logo-light.png" alt="" width="180" height="90" loading="lazy">
+    <nav aria-label="روابط التذييل">
+      <a href="#about" data-ar="عن محكور" data-en="About"></a>
+      <a href="#menu" data-ar="المنيو" data-en="Menu"></a>
+      <a href="#visit" data-ar="زورونا" data-en="Visit"></a>
+    </nav>
+    <p>© <span id="year"></span> <span data-ar="شاهي محكور" data-en="Mahkoor Tea"></span></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
