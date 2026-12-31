@@ -162,6 +162,11 @@ footer{background:var(--night);color:var(--cream);text-align:center;padding-bloc
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 @media (max-width:820px){.rows{grid-template-columns:minmax(0,1fr)}}
+
+.hero-copy{text-align:center}
+.hero-copy>p{margin-inline:auto}
+.hero-copy .actions{justify-content:center}
+.hero-copy>p.branch{width:fit-content;margin-top:18px;padding:6px 28px;border:1px solid #d9c7ac;border-radius:40px;font-family:var(--display);font-weight:600;font-size:clamp(1.25rem,3vw,1.7rem);color:var(--cream)}
 </style>
 </head>
 <body>
@@ -184,6 +189,7 @@ footer{background:var(--night);color:var(--cream);text-align:center;padding-bloc
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 data-ar="روّق على&#10;<em>شاهي محكور</em>" data-en="Slow down over&#10;<em>Mahkoor tea</em>"></h1>
+      <p class="branch" data-ar="فرع الفيصلية" data-en="Al Faisaliyah branch">فرع الفيصلية</p>
       <p data-ar="شاهي أحمر وأخضر، قهوة، سحلب في الشتاء، مشروبات باردة للصيف، وسناكات تكمّل القعدة." data-en="Red and green tea, coffee, sahlab in winter, cold drinks for summer, and snacks to go with them."></p>
       <div class="actions">
         <a class="btn solid" href="#menu" data-ar="تصفّح المنيو" data-en="Browse the menu"></a>
