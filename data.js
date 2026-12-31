@@ -2,10 +2,10 @@
 
 // Leave a value as '' and the site shows it as "coming soon" (no broken links).
 const SITE = {
-  address: { ar: '', en: '' },
-  hours:   { ar: '', en: '' },
+  address: { ar: 'طريق الأمير نايف بن عبدالعزيز الفرعي، الفيصلية، المدينة المنورة 42351 (DMMF6793)', en: 'Prince Nayef bin Abdulaziz Branch Road, Al Faisaliyah, Madinah 42351 (DMMF6793)' },
+  hours:   { ar: 'مفتوح 24 ساعة، طوال أيام الأسبوع', en: 'Open 24 hours, every day' },
   phone:   '',            // e.g. '+9665XXXXXXXX'
-  mapUrl:  '',            // Google Maps "Share" link
+  mapUrl:  'https://share.google/ylz5DzQ8yKLSTGZoM',            // Google Maps "Share" link
   social: { instagram: '', snapchat: '', tiktok: '', x: '', whatsapp: '' } // full URLs
 };
 
